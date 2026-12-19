@@ -1,0 +1,1 @@
+Pacotes e atualizações do FutManager: os instaladores e os arquivos que o jogo baixa ao se atualizar.
